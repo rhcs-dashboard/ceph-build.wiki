@@ -1,5 +1,7 @@
 # HOWTO contribute to Ceph CI Jenkins Jobs
 
+The full documentation can be found in [ceph-build](https://github.com/ceph/ceph-build/#readme).
+
 Ensure you have credentials for the [Ceph Jenkins Server](https://jenkins.ceph.com/).
 
 ## Installation
@@ -21,6 +23,8 @@ git remote add upstream git@github.com:ceph/ceph-build.git
 ```
 
 ## Testing changes
+
+* Create `$HOME/.jenkins_jobs.ini` on your local computer as explained in the [docs](https://github.com/ceph/ceph-build/#testing-jjb-changes-by-hand-before-merging-to-master).
 
 * Create a branch:
 ```
